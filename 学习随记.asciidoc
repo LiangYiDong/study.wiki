@@ -16,4 +16,16 @@
 
 
         var [getBrandPmsRes, getCouponRes] = await Promise.all([getBrandPms(), getBrandPms()])
+
+
+async function correctDemo() {
+    let p1 = sleep(1000);
+    let p2 = sleep(1000);
+    let p3 = sleep(1000);
+    await Promise.all([p1, p2, p3]);
+    console.log('clear the loading~');
+}
+correctDemo();// clear the loading~
+
+
 `
