@@ -1,3 +1,5 @@
+接口的请求：
+
 $.ajax({
   url: 'http://ddddd',
   type: 'get/post',
@@ -6,5 +8,6 @@ $.ajax({
     //要传的键之对
   ]
 }).done(function(re){
-
+   //处理返回的结果
 })
+
