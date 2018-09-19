@@ -1,0 +1,23 @@
+async 与 await的配合使用
+   async buildLink(){
+       for(var title of this.titList) {
+           console.log(title.index, 'before')
+           var res = await this.createLink(xxxxx);
+           console.log(title.index, 'after')
+       }
+       //处理1：（需要等第一步完成，才执行下一步）
+       await getBrandPms();
+       await getCoupon();
+       //处理2：（两个请求同步发出，等两个请求都有回应再执行下一步）
+       var [getBrandPmsRes, getCouponRes] = await Promise.all([getBrandPms(), getBrandPms()]);
+   };
+
+   //同上面的处理2意思一样
+   async function correctDemo() {
+        let p1 = sleep(1000);
+        let p2 = sleep(1000);
+        let p3 = sleep(1000);
+        await Promise.all([p1, p2, p3]);
+        console.log('clear the loading~');
+    }
+    correctDemo();// clear the loading
