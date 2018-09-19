@@ -1,4 +1,4 @@
-## async 与 await的配合使用
+# **async 与 await的配合使用**
    async buildLink(){
        for(var title of this.titList) {
            console.log(title.index, 'before')
@@ -22,7 +22,7 @@
     }
     correctDemo();// clear the loading
 
-## for in 与 for of
+# **for in 与 for of**
  //for in是ES5标准，遍历key. 
  //for of是ES6标准，遍历value.
     for (var key in arr){
