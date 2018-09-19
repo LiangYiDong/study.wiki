@@ -23,11 +23,11 @@
     correctDemo();// clear the loading
 
 ** for in 与 for of
-for in是ES5标准，遍历key. 
-for of是ES6标准，遍历value.
-for (var key in arr){
-    console.log(arr[key]);
-}
-for (var value of arr){
-    console.log(value);
-}
+ //for in是ES5标准，遍历key. 
+ //for of是ES6标准，遍历value.
+    for (var key in arr){
+        console.log(arr[key]);
+    }
+    for (var value of arr){
+        console.log(value);
+    }
