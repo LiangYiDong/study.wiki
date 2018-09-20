@@ -30,3 +30,21 @@
     for (var value of arr){
         console.log(value);
     }
+
+# **面向切片编程的思想**
+   var sayHello = function(a,b,c) {
+       console.log('hello')
+       // ...
+   }
+   //执行sayHello方法，在输出hello之前和之后输出其他的东西
+   var oldSayHello = sayHello;
+   sayHello = function(a,b,c) {
+       console.log('before hello')
+       oldSayHello.call(this, a, b,c)
+       console.log('after hello')
+   }
+   sayHello();
+   //输出的内容：
+   before hello
+   hello
+   after hello
