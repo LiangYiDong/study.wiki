@@ -32,6 +32,7 @@
     }
 
 # **面向切片编程的思想**
+   //可以在封装好的一个方法的之前和之后做自己想做的处理，形成一个拦截器
    var sayHello = function(a,b,c) {
        console.log('hello')
        // ...
