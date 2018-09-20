@@ -49,3 +49,14 @@
    before hello
    hello
    after hello
+
+# **运用对象来做去重处理**
+   var arr = [{vid: 11,name:"dedn"},{vid:22,name:"fdee"},{vid:22,name:"dfde"}]
+   var vids = {};
+   var arrAfter = arr.map((item,index) => {
+      if(vids[item.vid]) return;
+      vids[item.vid] = true;
+      return item;
+   }).filter(item => item);
+   console.log(arrAfter);
+   //filter(item => item) 过滤为空的数据
